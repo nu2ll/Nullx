@@ -4,8 +4,8 @@ google.maps.visualRefresh = true;
 var app = {
 
   baseUrl: "http://{user}.cartodb.com/api/v2/viz/{id}/viz.json",
-  pointsId: ["aemkei", "3c32d908-eb0d-11e2-8fc0-09619d7480f3"],
-  linesId: ["aemkei2", "5dbfb502-edf4-11e2-b397-05b0583ab863"],
+  pointsId: ["arown", "3c32d908-eb0d-11e2-8fc0-09619d7480f3"],
+  linesId: ["arown2", "5dbfb502-edf4-11e2-b397-05b0583ab863"],
 
   styles: [
     {

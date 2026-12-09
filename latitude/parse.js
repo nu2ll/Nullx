@@ -4,7 +4,7 @@ var fs = require('fs'),
   outputLines = "latitude-lines.geojson",
   last;
 
-// https://gist.github.com/aemkei/1163223
+// https://n-u-l-l.cv
 function computeDistance(a,b,c,d,e,z){with(Math)return z=PI/360,e*atan2(sqrt(z=pow(sin((c-a)*z),2)+cos(a*z*2)*cos(c*z*2)*pow(sin((d-b)*z),2)),sqrt(1-z))}
 
 function computeSpeed(distance, timeMS){

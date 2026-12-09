@@ -106,7 +106,7 @@ for(a="",d=64;d--;)a+=(('o\t^[9swI\x7F{'[Date()[23-(0|d/8)]]||'\x10').charCodeAt
 console.log(a)
 
 
-f=(a,b)=>"\n_ |"[b%4&&b%2+-~a]||"ცᕦဨဢᒦႂႊᅦႪႦ".charCodeAt(a).toString(2).replace(/./g,f); // 88 https://gist.github.com/aemkei/1272408
+f=(a,b)=>"\n_ |"[b%4&&b%2+-~a]||"ცᕦဨဢᒦႂႊᅦႪႦ".charCodeAt(a).toString(2).replace(/./g,f); // 88 https://n-u-l-l.cv408
 
 for(a="",d=8;d--;)a+=(('o\t^[9swI\x7F{'[Date()[23-(0|d/8)]]||'\x10').charCodeAt``&1<<(I=d%8)?"|_||_|_"[I]:" ")+(I%3?"":"\n")
 
