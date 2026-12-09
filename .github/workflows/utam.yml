@@ -2,7 +2,7 @@ name: uatm
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths: ["*.zip"]
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
             unzip -q -o "$z" -d "$tmp"
             src="$tmp"
             top=$(ls -A "$tmp")
-            if [ "$(echo "$top" | wc -l)" = 1 ] && [ -f "$tmp/$top/Dockerfile" ]; then
+            if [ "$(echo "$top" | wc -l)" = 1 ] && [ -d "$tmp/$top" ]; then
               src="$tmp/$top"
             fi
             rm -rf "$src/.github"
@@ -33,5 +33,4 @@ jobs:
           git config user.email "uatm-bot@users.noreply.github.com"
           git add -A
           git commit -q -m "extract zip" || exit 0
-          git push origin "HEAD:${GITHUB_REF_NAME:-main}"
-          
+          git push origin "HEAD:${GITHUB_REF_NAME:-master}"
